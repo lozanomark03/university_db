@@ -1,0 +1,6 @@
+-- Create UniversityDB
+CREATE DATABASE `UniversityDB`;
+-- Use the database
+USE `UniversityDB`;
+-- Verify
+SELECT DATABASE();
